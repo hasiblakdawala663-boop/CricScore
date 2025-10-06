@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Player Role Spinner items -->
+    <string-array name="player_roles">
+        <item>Select Player Role</item>
+        <item>Batsman</item>
+        <item>Bowler</item>
+        <item>All-rounder</item>
+        <item>Wicketkeeper</item>
+    </string-array>
+
+    <!-- Player Type Spinner items -->
+    <string-array name="player_types">
+        <item>Select Player Type</item>
+        <item>Right-hand</item>
+        <item>Left-hand</item>
+    </string-array>
+
+
+
+</resources>

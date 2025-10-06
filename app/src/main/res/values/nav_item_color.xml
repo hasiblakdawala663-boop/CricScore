@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="bg_dark">#0B1220</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_secondary">#8A8D95</color>
+    <color name="primary_green">#22D59C</color>
+    <color name="tab_inactive">#6F7380</color>
+    <color name="bg_live_text">#FFFFFF</color>
+
+    <!-- bottom nav selector (example) -->
+    <color name="nav_active">#22D59C</color>
+    <color name="nav_inactive">#8A8D95</color>
+
+</resources>

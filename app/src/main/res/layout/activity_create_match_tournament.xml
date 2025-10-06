@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1220"
+    android:padding="16dp"
+    tools:context=".CreateMatchTournament">
+
+    <!-- Top Tabs -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:background="@drawable/bg_tab"
+        app:tabIndicatorColor="#22D59C"
+        app:tabSelectedTextColor="#22D59C"
+        app:tabTextColor="@android:color/white"
+        app:tabMode="fixed"
+        app:tabGravity="fill"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="4dp"/>
+
+    <!-- Container for switching layouts -->
+    <FrameLayout
+        android:id="@+id/frameContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/tabLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Match Layout -->
+        <ScrollView
+            android:id="@+id/layoutMatch"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal">
+
+                <EditText
+                    android:id="@+id/etTeamA"
+                    android:hint="Team A Name"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"
+                    android:drawableEnd="@drawable/ic_team"/>
+
+                <EditText
+                    android:id="@+id/etTeamB"
+                    android:hint="Team B Name"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"
+                    android:drawableEnd="@drawable/ic_team"/>
+
+                <EditText
+                    android:id="@+id/etMatchType"
+                    android:hint="Match Type"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"
+                    android:drawableEnd="@drawable/ic_match_type"/>
+
+                <EditText
+                    android:id="@+id/etOvers"
+                    android:hint="Number of Overs"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"
+                    android:inputType="number"/>
+
+                <EditText
+                    android:id="@+id/etTossWonBy"
+                    android:hint="Toss Won By"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"
+                    android:drawableEnd="@drawable/ic_team"/>
+
+                <EditText
+                    android:id="@+id/etMatchDate"
+                    android:hint="Match Date"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"
+                    android:drawableEnd="@drawable/ic_celender"/>
+
+                <Button
+                    android:id="@+id/btnCreateMatch"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="20dp"
+                    android:text="Create Match"
+                    android:backgroundTint="#22D59C"
+                    android:textColor="@android:color/white"
+                    android:paddingEnd="12dp"/>
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Tournament Layout -->
+        <ScrollView
+            android:id="@+id/layoutTournament"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal">
+
+                <EditText
+                    android:id="@+id/etTournamentName"
+                    android:hint="Tournament Name"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"
+                    android:drawableEnd="@drawable/ic_trophy"/>
+
+                <EditText
+                    android:id="@+id/etNumberOfTeams"
+                    android:hint="Number of Teams"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"
+                    android:inputType="number"
+                    android:drawableEnd="@drawable/ic_team"/>
+
+                <EditText
+                    android:id="@+id/etStartDate"
+                    android:hint="Start Date"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"/>
+
+                <EditText
+                    android:id="@+id/etEndDate"
+                    android:hint="End Date"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_edittext"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="#888888"/>
+
+                <Button
+                    android:id="@+id/btnCreateTournament"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="20dp"
+                    android:text="Create Tournament"
+                    android:backgroundTint="#22D59C"
+                    android:textColor="@android:color/white"
+                    android:paddingEnd="12dp"/>
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
